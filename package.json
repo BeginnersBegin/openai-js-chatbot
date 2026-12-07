@@ -1,0 +1,16 @@
+{
+  "name": "openai-js-chatbot",
+  "version": "1.0.0",
+  "description": "Software development Q&A chatbot built with Node.js, Express and the OpenAI API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "Apache-2.0",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
